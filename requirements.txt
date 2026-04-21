@@ -1,0 +1,20 @@
+fastapi
+uvicorn
+sqlalchemy
+passlib[bcrypt]
+python-jose
+python-multipart
+psycopg2-binary
+email-validator
+
+# ------------------------------------------------------------
+# File recap (memory notes)
+# fastapi: API framework
+# uvicorn: ASGI server to run FastAPI
+# sqlalchemy: ORM for database access
+# passlib[bcrypt]: password hashing
+# python-jose: JWT encode/decode
+# python-multipart: supports OAuth2 form login payloads
+# psycopg2-binary: PostgreSQL driver
+# email-validator: EmailStr validation support in Pydantic
+# ------------------------------------------------------------
